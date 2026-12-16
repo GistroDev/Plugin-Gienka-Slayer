@@ -64,7 +64,6 @@ import net.runelite.client.plugins.worldhopper.ping.Ping;
 import net.runelite.client.ui.ClientToolbar;
 import net.runelite.client.ui.NavigationButton;
 import net.runelite.client.ui.overlay.OverlayManager;
-import net.runelite.client.util.ImageUtil;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
@@ -254,25 +253,13 @@ public class SlayerPlugin extends Plugin
 
 	private static BufferedImage createIcon()
 	{
-		try
-		{
-			BufferedImage icon = javax.imageio.ImageIO.read(
-				SlayerPlugin.class.getResourceAsStream("/slayer-icon.png"));
-			if (icon != null)
-			{
-				return ImageUtil.resizeImage(icon, 16, 16);
-			}
-		}
-		catch (java.io.IOException ignored)
-		{
-		}
 		BufferedImage image = new BufferedImage(16, 16, BufferedImage.TYPE_INT_ARGB);
 		java.awt.Graphics2D graphics = image.createGraphics();
 		graphics.setRenderingHint(java.awt.RenderingHints.KEY_ANTIALIASING,
 			java.awt.RenderingHints.VALUE_ANTIALIAS_ON);
 		graphics.setColor(new java.awt.Color(220, 40, 40));
 		graphics.setFont(new java.awt.Font(java.awt.Font.SANS_SERIF, java.awt.Font.BOLD, 14));
-		graphics.drawString("S", 1, 13);
+		graphics.drawString("G", 1, 13);
 		graphics.dispose();
 		return image;
 	}

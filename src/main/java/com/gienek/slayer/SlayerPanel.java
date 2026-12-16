@@ -535,7 +535,7 @@ public class SlayerPanel extends PluginPanel
 
 		JPanel itemHeader = new JPanel(new BorderLayout());
 		itemHeader.setOpaque(false);
-		itemHeader.add(headerLabel("Item Search"), BorderLayout.WEST);
+		itemHeader.add(headerLabel("Grand Exchange"), BorderLayout.WEST);
 		itemCard.add(itemHeader, BorderLayout.NORTH);
 
 		itemSearchBar = new IconTextField();
