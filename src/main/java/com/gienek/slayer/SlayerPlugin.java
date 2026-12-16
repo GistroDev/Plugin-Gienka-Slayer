@@ -119,6 +119,9 @@ public class SlayerPlugin extends Plugin
 	@Inject
 	private ItemManager itemManager;
 
+	@Inject
+	private HornSound hornSound;
+
 	private NavigationButton navigationButton;
 	private final ScheduledExecutorService pingExecutor =
 		Executors.newSingleThreadScheduledExecutor(r ->
@@ -868,7 +871,7 @@ public class SlayerPlugin extends Plugin
 			if (realTaskEnded && !taskCompleteAnnounced)
 			{
 				log.debug("Slayer task complete: {}", taskName.isEmpty() ? "(overridden)" : taskName);
-				HornSound.playTaskComplete();
+				hornSound.playTaskComplete();
 				taskCompleteAnnounced = true;
 			}
 			if (taskSynced)

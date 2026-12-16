@@ -89,6 +89,7 @@ public class SlayerPanel extends PluginPanel
 	private final ItemManager itemManager;
 	private final OkHttpClient httpClient;
 	private final Gson gson;
+	private final HornSound hornSound;
 
 	private IconTextField itemSearchBar;
 	private final JPanel itemResultsPanel = new JPanel();
@@ -135,7 +136,7 @@ public class SlayerPanel extends PluginPanel
 
 	@Inject
 	SlayerPanel(SlayerPlugin plugin, SlayerConfig config, ConfigManager configManager,
-		ItemManager itemManager, OkHttpClient httpClient, Gson gson)
+		ItemManager itemManager, OkHttpClient httpClient, Gson gson, HornSound hornSound)
 	{
 		this.plugin = plugin;
 		this.config = config;
@@ -143,6 +144,7 @@ public class SlayerPanel extends PluginPanel
 		this.itemManager = itemManager;
 		this.httpClient = httpClient;
 		this.gson = gson;
+		this.hornSound = hornSound;
 
 		setBorder(BorderFactory.createEmptyBorder(4, 10, 10, 10));
 		setBackground(ColorScheme.DARK_GRAY_COLOR);
@@ -173,7 +175,7 @@ public class SlayerPanel extends PluginPanel
 				@Override
 				public void mouseClicked(java.awt.event.MouseEvent e)
 				{
-					HornSound.playLogo();
+					hornSound.playLogo();
 				}
 			});
 			c.insets = new Insets(0, -10, 10, -10);

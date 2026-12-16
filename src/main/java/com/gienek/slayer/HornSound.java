@@ -24,92 +24,46 @@
  */
 package com.gienek.slayer;
 
-import java.io.BufferedInputStream;
-import java.io.InputStream;
-import javax.sound.sampled.AudioSystem;
-import javax.sound.sampled.Clip;
-import javax.sound.sampled.LineEvent;
-import javax.sound.sampled.LineListener;
+import javax.inject.Inject;
+import javax.inject.Singleton;
 import lombok.extern.slf4j.Slf4j;
+import net.runelite.client.audio.AudioPlayer;
 
 @Slf4j
-public final class HornSound
+@Singleton
+public class HornSound
 {
 	private static final String LOGO = "/not-recognized-track1.wav";
 	private static final String TASK_COMPLETE = "/haradrim-horn.wav";
-	private static volatile Clip activeClip;
 
-	private HornSound()
-	{
-	}
+	@Inject
+	private AudioPlayer audioPlayer;
 
-	public static void playLogo()
+	public void playLogo()
 	{
 		play(LOGO);
 	}
 
-	public static void playTaskComplete()
+	public void playTaskComplete()
 	{
 		play(TASK_COMPLETE);
 	}
 
-	private static void play(String resource)
+	private void play(String resource)
 	{
-		stop();
-		Thread thread = new Thread(() -> playInternal(resource), "gienek-slayer-sound");
-		thread.setDaemon(true);
-		thread.start();
-	}
-
-	public static void stop()
-	{
-		Clip clip = activeClip;
-		activeClip = null;
-		if (clip != null)
+		// AudioPlayer.play does file IO - keep it off the client and EDT threads
+		Thread thread = new Thread(() ->
 		{
 			try
 			{
-				clip.stop();
+				audioPlayer.play(HornSound.class, resource, 0);
 			}
-			catch (IllegalStateException ignored)
+			catch (Exception e)
 			{
-				// already closed by the line listener
+				log.warn("Failed to play sound {}", resource, e);
 			}
-			clip.close();
-		}
-	}
-
-	private static void playInternal(String resource)
-	{
-		try (InputStream in = HornSound.class.getResourceAsStream(resource))
-		{
-			if (in == null)
-			{
-				return;
-			}
-			Clip clip = AudioSystem.getClip();
-			clip.open(AudioSystem.getAudioInputStream(new BufferedInputStream(in)));
-			activeClip = clip;
-			clip.addLineListener(new LineListener()
-			{
-				@Override
-				public void update(LineEvent event)
-				{
-					if (event.getType() == LineEvent.Type.STOP)
-					{
-						clip.close();
-						if (activeClip == clip)
-						{
-							activeClip = null;
-						}
-					}
-				}
-			});
-			clip.start();
-		}
-		catch (Exception e)
-		{
-			log.warn("Failed to play sound {}", resource, e);
-		}
+		}, "gienek-slayer-sound");
+		thread.setDaemon(true);
+		thread.start();
 	}
 }
