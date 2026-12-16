@@ -1,0 +1,380 @@
+{
+  "aberrant spectres": {
+    "weakness": "Magic",
+    "style": "Magic (trident of the seas / sang staff) or ranged with slayer helm",
+    "needs": "Slayer helmet (or nose peg + mirror shield), facemask not required",
+    "location": "Stronghold Slayer Cave, Catacombs of Kourend"
+  },
+  "abyssal demons": {
+    "weakness": "Crush / Magic",
+    "style": "Melee with crush weapon or magic",
+    "needs": "Facemask or slayer helmet (they drain prayer)",
+    "location": "Slayer Tower, Catacombs of Kourend, Smoke Dungeon"
+  },
+  "abyssal leeches": {
+    "weakness": "Crush",
+    "style": "Melee crush or magic",
+    "needs": "Slayer helmet, lightsource in Catacombs",
+    "location": "Catacombs of Kourend (underground river)"
+  },
+  "bloodveld": {
+    "weakness": "Salve ammo (darklight also works)",
+    "style": "Ranged with slayer helm, or melee with salted spider / darklight",
+    "needs": "Slayer helmet, Salve amulet optional, dodging tile under them",
+    "location": "Slayer Tower basement, Catacombs of Kourend"
+  },
+  "banshees": {
+    "weakness": "Magic",
+    "style": "Magic or crush melee",
+    "needs": "Slayer helmet or earmuffs (they scream)",
+    "location": "Stronghold Slayer Cave, Edgeville Dungeon"
+  },
+  "basilisks": {
+    "weakness": "Magic / Ranged",
+    "style": "Magic or ranged with slayer helm",
+    "needs": "Slayer helmet or mirror shield (stone gaze)",
+    "location": "Fremennik Slayer Dungeon, Stronghold Slayer Cave"
+  },
+  "black demons": {
+    "weakness": "Crush",
+    "style": "Melee crush, or magic with trident",
+    "needs": "Slayer helmet, anti-poison (they are venomous)",
+    "location": "Slayer Tower, Catacombs of Kourend, Chaos Temple"
+  },
+  "blue dragons": {
+    "weakness": "Magic (dragonfire protection helps)",
+    "style": "Magic or ranged with anti-dragon shield",
+    "needs": "Anti-dragon shield or ward, super antifire optional",
+    "location": "Taverley Dungeon, Stronghold Slayer Cave"
+  },
+  "brine rats": {
+    "weakness": "Crush",
+    "style": "Any melee, fast kills",
+    "needs": "Nothing special",
+    "location": "Brine Rat Cavern (Shayzien), Myreque hideout"
+  },
+  "cave bugs": {
+    "weakness": "Crush",
+    "style": "Fast melee, low defence gear ok",
+    "needs": "Nothing special",
+    "location": "Dorgesh-Kaan, Lumbridge swamp caves"
+  },
+  "cave crawlers": {
+    "weakness": "Ranged / Magic",
+    "style": "Magic or ranged, they hit hard melee",
+    "needs": "Slayer helmet, high defence recommended",
+    "location": "Fremennik Slayer Dungeon"
+  },
+  "cave slime": {
+    "weakness": "Crush",
+    "style": "Melee crush works well",
+    "needs": "Slayer helmet (smothers you)",
+    "location": "Cave slime pit near Rellekka"
+  },
+  "cave horror": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet, prayer against melee",
+    "location": "Fremennik Slayer Dungeon, Mos Le'Harmless"
+  },
+  "cockatrice": {
+    "weakness": "Magic / Ranged",
+    "style": "Magic or ranged with slayer helm",
+    "needs": "Slayer helmet or mirror shield",
+    "location": "Fremennik Slayer Dungeon"
+  },
+  "crawling hand": {
+    "weakness": "Crush",
+    "style": "Fast melee",
+    "needs": "Slayer helmet (they are everywhere)",
+    "location": "Stronghold Slayer Cave, Catacombs of Kourend"
+  },
+  "dagannoth": {
+    "weakness": "Stab / Crush",
+    "style": "Melee stab or crush",
+    "needs": "Slayer helmet, protect from magic (they cast)",
+    "location": "Waterbirth Dungeon, Catacombs"
+  },
+  "dark beast": {
+    "weakness": "Salve ammo / crush",
+    "style": "Melee crush or ranged with slayer helm",
+    "needs": "Slayer helmet, dodging mechanics",
+    "location": "Stronghold Slayer Cave, Catacombs"
+  },
+  "death spawns": {
+    "weakness": "Crush / Stab",
+    "style": "Melee, kill them before they reach you",
+    "needs": "Slayer helmet, antifire for lava version",
+    "location": "Catacombs of Kourend (with DT2 bosses)"
+  },
+  "dust devil": {
+    "weakness": "Magic / Ranged",
+    "style": "Magic or ranged",
+    "needs": "Slayer helmet or facemask, dust-free area",
+    "location": "Slayer Tower basement, Smoke Dungeon, Desert"
+  },
+  "duke sucellus": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet, prayer switching",
+    "location": "Catacombs of Kourend"
+  },
+  "earth warrior": {
+    "weakness": "Magic / Ranged",
+    "style": "Magic or ranged",
+    "needs": "Slayer helmet, decent armour",
+    "location": "Catacombs of Kourend"
+  },
+  "elves": {
+    "weakness": "Crush / Stab",
+    "style": "Melee crush or stab",
+    "needs": "Slayer helmet, elf crystal to damage elves",
+    "location": "Prifddinas, Iorwerth dungeon, Lletya"
+  },
+  "experiments": {
+    "weakness": "Magic / Ranged",
+    "style": "Magic or ranged, keep distance",
+    "needs": "Slayer helmet, high magic defence",
+    "location": "Professor Gracken's experiments (Feldip Hills)"
+  },
+  "feathered snakes": {
+    "weakness": "Ranged",
+    "style": "Ranged is best",
+    "needs": "Anti-venom (they are venomous)",
+    "location": "Civitas illa Fortis, Varlamore"
+  },
+  "fire giants": {
+    "weakness": "Magic",
+    "style": "Magic or ranged",
+    "needs": "Anti-dragon shield optional, food",
+    "location": "Brimhaven dungeon, Karuulm dungeon, Smoke dungeon"
+  },
+  "fire warriors": {
+    "weakness": "Magic / Ranged",
+    "style": "Magic or ranged",
+    "needs": "Slayer helmet, antifire potion",
+    "location": "Catacombs of Kourend"
+  },
+  "fossil wyverns": {
+    "weakness": "Stab / Crush",
+    "style": "Melee stab or crush",
+    "needs": "Slayer helmet, antipoison, good food",
+    "location": "Fossil Island mushroom forest"
+  },
+  "gargoyles": {
+    "weakness": "Crush (rock hammer finish)",
+    "style": "Any style, finish with rock hammer",
+    "needs": "Rock hammer or slayer helm (auto-crush)",
+    "location": "Slayer Tower, Catacombs of Kourend"
+  },
+  "gargoyle": {
+    "weakness": "Crush (rock hammer finish)",
+    "style": "Any style, finish with rock hammer",
+    "needs": "Rock hammer or slayer helm",
+    "location": "Slayer Tower, Catacombs of Kourend"
+  },
+  "greater demons": {
+    "weakness": "Crush / Stab",
+    "style": "Melee crush or stab",
+    "needs": "Slayer helmet, anti-poison",
+    "location": "Slayer Tower, Catacombs, Edgeville dungeon"
+  },
+  "hellhounds": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet, antifire for Cerberus",
+    "location": "Taverley dungeon, Stronghold Slayer Cave"
+  },
+  "hydras": {
+    "weakness": "Magic",
+    "style": "Magic (works on all heads)",
+    "needs": "Slayer helmet, antifire for Karuulm",
+    "location": "Stronghold Slayer Cave, Karuulm Slayer Dungeon"
+  },
+  "ice giants": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Warm clothing (Asgarnia), slayer helmet",
+    "location": "Asgarnian ice dungeon, Weiss"
+  },
+  "ice warriors": {
+    "weakness": "Crush / Stab",
+    "style": "Melee",
+    "needs": "Warm clothing, slayer helmet",
+    "location": "Asgarnian ice dungeon"
+  },
+  "infernal mages": {
+    "weakness": "Magic",
+    "style": "Magic or crush",
+    "needs": "Slayer helmet, antifire",
+    "location": "Slayer Tower, Catacombs"
+  },
+  "iron dragons": {
+    "weakness": "Stab / Magic",
+    "style": "Stab melee or magic, anti-dragon shield",
+    "needs": "Anti-dragon shield, antifire",
+    "location": "Brimhaven dungeon, Karuulm, Smoke dungeon"
+  },
+  "jellies": {
+    "weakness": "Crush / Stab",
+    "style": "Melee",
+    "needs": "Slayer helmet, watch for split",
+    "location": "Slayer Tower, Catacombs"
+  },
+  "kalphites": {
+    "weakness": "Slash",
+    "style": "Slash melee",
+    "needs": "Leaf-bladed spear or slash weapons",
+    "location": "Kalphite lair, KQ"
+  },
+  "killing scorpions": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet",
+    "location": "Kalphite cave, Stronghold Slayer Cave"
+  },
+  "kurasks": {
+    "weakness": "Crush",
+    "style": "Melee crush or magic",
+    "needs": "Slayer helmet (they poison)",
+    "location": "Fremennik Slayer Dungeon, Catacombs"
+  },
+  "lava dragons": {
+    "weakness": "Stab / Magic",
+    "style": "Stab or magic, anti-dragon shield",
+    "needs": "Anti-dragon shield, antifire, super restore",
+    "location": "Karuulm slayer dungeon"
+  },
+  "lesser demons": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet, anti-poison",
+    "location": "Slayer Tower, Catacombs, Edgeville dungeon"
+  },
+  "mandriths": {
+    "weakness": "Crush / Ranged",
+    "style": "Melee crush or ranged",
+    "needs": "Slayer helmet, antifire",
+    "location": "Fremennik Slayer Dungeon"
+  },
+  "mutated zygomites": {
+    "weakness": "Slash",
+    "style": "Slash melee",
+    "needs": "Slayer helmet (they are everywhere)",
+    "location": "Forthos dungeon, Catacombs"
+  },
+  "nechryael": {
+    "weakness": "Stab / Crush",
+    "style": "Melee stab or crush",
+    "needs": "Slayer helmet, protect from magic (they freeze)",
+    "location": "Catacombs of Kourend, Slayer Tower"
+  },
+  "rock crabs": {
+    "weakness": "Ranged / Crush",
+    "style": "Ranged or melee, fast task",
+    "needs": "Nothing special",
+    "location": "Rellekka rocks"
+  },
+  "rockslugs": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet (salt reduces def), salve optional",
+    "location": "Weiss, Stronghold Slayer Cave"
+  },
+  "scorpia": {
+    "weakness": "Crush / Stab",
+    "style": "Melee crush or stab",
+    "needs": "Anti-venom, slayer helm",
+    "location": "Scorpion pit, Varrock sewers"
+  },
+  "scorpions": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Anti-venom",
+    "location": "Stronghold Slayer Cave, Al Kharid"
+  },
+  "skeletal wyverns": {
+ "weakness": "Stab",
+    "style": "Melee stab, ice breath protection",
+    "needs": "Slayer helmet, facemask, ice gloves? anti-ice breath",
+    "location": "Karanga's cave, Fossil Island, Abyss"
+  },
+  "smoke demons": {
+ "weakness": "Stab / Crush",
+    "style": "Melee stab or crush",
+    "needs": "Slayer helmet, facemask (smoke)",
+    "location": "Smoke dungeon, Catacombs"
+  },
+  "spiritual creatures": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet, ectoplasm for healing",
+    "location": "Forthos dungeon, God Wars Dungeon"
+  },
+  "steel dragons": {
+    "weakness": "Stab",
+    "style": "Stab melee, anti-dragon shield",
+    "needs": "Anti-dragon shield, antifire",
+    "location": "Brimhaven dungeon, Karuulm, Smoke dungeon"
+  },
+  "suqahs": {
+ "weakness": "Crush / Stab",
+    "style": "Melee",
+    "needs": "Slayer helmet, antifire",
+    "location": "Fremennik Slayer Dungeon"
+  },
+  "terror dogs": {
+ "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet, prayer vs ranged",
+    "location": "Stronghold Slayer Cave, Catacombs"
+  },
+  "turoth": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet, high defence",
+    "location": "Kourend catacombs"
+  },
+  "vampyres": {
+    "weakness": "Crush / Stab",
+    "style": "Melee crush or stab",
+    "needs": "Slayer helmet, garlic optional",
+    "location": "Nardah, Mort Myre, Paterdomus"
+  },
+  "vorkath": {
+    "weakness": "Magic / Stab",
+    "style": "Magic or stab, pray correctly",
+    "needs": "Slayer helmet, antifire, good food",
+    "location": "Ungael"
+  },
+  "warriors": {
+    "weakness": "Crush / Stab",
+    "style": "Melee",
+    "needs": "Slayer helmet",
+    "location": "Edgeville dungeon, Catacombs"
+  },
+  "waterfiends": {
+    "weakness": "Crush",
+    "style": "Melee crush",
+    "needs": "Slayer helmet, antifire",
+    "location": "Stronghold Slayer Cave, Catacombs"
+  },
+  "wyrms": {
+    "weakness": "Magic / Ranged",
+    "style": "Magic or ranged",
+    "needs": "Slayer helmet, antifire optional",
+    "location": "Karuulm Slayer Dungeon, Fossil Island"
+  },
+  "zombies": {
+    "weakness": "Crush",
+    "style": "Any melee, fast task",
+    "needs": "Slayer helmet (they are everywhere)",
+    "location": "Varrock sewers, Stronghold Slayer Cave"
+  },
+  "zulrah": {
+    "weakness": "Ranged / Magic",
+    "style": "Ranged with blowpipe or magic trident",
+    "needs": "Serpentine helm, antifire, Zul-andra teleport",
+    "location": "Zul-Andra"
+  }
+}
